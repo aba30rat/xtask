@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11131b" />
+    <link rel="icon" href="data:," />
+    <title>همراه ایجنت | واگذاری کار</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="همراه ایجنت، صفحه اصلی">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>همراه ایجنت</span>
+        </a>
+        <span class="avatar" aria-label="حساب کاربری">م</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">میز کار شما</p>
+        <h1 id="page-title">کار رو بسپار،<br /><span>از هرجا پیگیری کن.</span></h1>
+        <p class="intro-copy">یک کار تعریف کن و وضعیت درخواست‌های ایجنت موقتت را همین‌جا ببین.</p>
+      </section>
+
+      <aside class="notice" role="note">
+        <span class="notice-icon" aria-hidden="true">ⓘ</span>
+        <p>نمونهٔ اولیهٔ رابط کاربری است؛ اجرای واقعی ایجنت هنوز به سرویس backend متصل نیست.</p>
+      </aside>
+
+      <section class="form-card" aria-labelledby="new-task-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">شروع یک کار</p>
+            <h2 id="new-task-title">چه کاری انجام شود؟</h2>
+          </div>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </div>
+        <form id="task-form">
+          <label for="task-description">شرح کار</label>
+          <textarea
+            id="task-description"
+            name="description"
+            rows="4"
+            maxlength="500"
+            placeholder="مثلاً: فایل‌های پروژه را بررسی کن و یک خلاصه از کارهای باقی‌مانده بنویس…"
+            required
+          ></textarea>
+          <div class="form-footer">
+            <span id="char-count">۰ / ۵۰۰</span>
+            <button class="submit-button" type="submit">
+              <span>ثبت درخواست</span>
+              <span aria-hidden="true">←</span>
+            </button>
+          </div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="tasks-section" aria-labelledby="tasks-title">
+        <div class="tasks-header">
+          <div>
+            <p class="eyebrow">درخواست‌های اخیر</p>
+            <h2 id="tasks-title">کارهای من <span id="task-count" class="count">۰</span></h2>
+          </div>
+          <button id="clear-completed" class="text-button" type="button">پاک‌کردن انجام‌شده‌ها</button>
+        </div>
+        <div id="task-list" class="task-list" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state">
+          <span aria-hidden="true">☼</span>
+          هنوز کاری ثبت نکردی.<br />اولین درخواستت را از بالا بساز.
+        </p>
+      </section>
+
+      <footer>درخواست‌ها فقط روی همین دستگاه ذخیره می‌شوند.</footer>
+    </main>
+  </body>
+</html>
